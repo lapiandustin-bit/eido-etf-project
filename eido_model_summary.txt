@@ -1,0 +1,30 @@
+EIDO MODEL - readable summary
+========================================
+Trained on real 2026 data through: 2026-12-29
+Tested on 128 days it never saw: right direction 51.6%
+(Always guessing 'down' would have scored 53.1%, so the model has no real edge.)
+
+INPUTS (known at the New York close):
+  premium  = EIDO price / NAV - 1
+  eido_ret = EIDO's move today
+  spy_ret  = SPY's move today
+  fv_adj   = iShares fair-value adjustment (NAV / Non-FV NAV - 1)
+
+MODEL 1 - size: expected NAV move tomorrow =
+  -0.0027
+  +0.493 x premium
+  +0.091 x eido_ret
+  +0.197 x spy_ret
+  -0.758 x fv_adj
+
+MODEL 2 - direction: chance NAV goes up tomorrow (logistic regression)
+  Weights on standardized inputs (bigger = more influence; + pushes toward 'up'):
+  premium   +0.284
+  eido_ret  +0.227
+  spy_ret   -0.092
+  fv_adj    +0.160
+
+HOW TO READ IT:
+  - A higher premium today means NAV tends to rise tomorrow (EIDO priced the news first).
+  - A big positive fv_adj means iShares already moved NAV up, so less catch-up is left.
+  - If EIDO is within about +/-0.6% of the model's fair value, there is no trade after costs.
