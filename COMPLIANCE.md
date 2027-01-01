@@ -1,0 +1,11 @@
+# Compliance and Disclosures
+
+*These disclosures follow the practices in the open-source finance_skills guides by Joel Lewis (advertising-compliance, bet-sizing, data-quality and market-data). The author is a student, not a registered investment adviser, and this repo is not an advertisement for advisory services. The standards are applied voluntarily as good practice.*
+
+- **Not investment advice.** This is an educational study of one ETF in one year (2026). Nothing here recommends buying, selling or holding EIDO or any security. Past price behavior doesn't predict future results.
+- **Hypothetical arbitrage figures.** The "30% of days cleared costs" result is hypothetical and was never traded. It assumes an estimated 0.61% all-in cost made up of the bid-ask spread, the creation/redemption fee, Indonesian trading and currency costs, and one day of funding for the U.S. T+1 vs. Indonesian T+2 settlement gap at an assumed 5% rate. Real costs vary by firm, trade size and day. The result also ignores market impact and the fact that only authorized participants can create or redeem shares.
+- **Full period shown, not a selected one.** All 250 trading days of 2026 are used, including the worst months. 2026 was an unusual stress year for Indonesia (EIDO fell 46%), so results may not carry over to calmer years.
+- **The ML model is not a trading signal.** `eido_model.joblib` and `predict_eido.py` are there to show the method. The model did **not** beat a simple baseline out of sample.
+- **Data quality checks.** Prices come from Yahoo Finance (closes) and iShares (NAV, Non-FV NAV, shares outstanding). NAV is partly stale on days Jakarta is closed and New York is open, and the holiday list is incomplete (8 confirmed Jakarta-only closures). The Excel model and the Python script were cross-checked and produce matching results.
+- **Data use.** The price and NAV files are included so results can be reproduced. They come from public pages whose terms of use may limit redistribution. Use them for personal and educational purposes only, and get the data from the original sources for anything else.
+- **AI assistance.** AI tools helped write code and text. The author reviewed the analysis choices and results.

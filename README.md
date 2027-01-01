@@ -2,6 +2,8 @@
 
 How well does the U.S.-traded iShares MSCI Indonesia ETF (EIDO) price Indonesian stocks while the Jakarta market is closed, and when would arbitrage pay after costs?
 
+*Student project using real 2026 data. Educational, not investment advice. Arbitrage results are hypothetical; see [COMPLIANCE.md](COMPLIANCE.md) for assumptions, limitations and data use.*
+
 ![Premium/discount](charts/eido_premium.png)
 
 ## Key findings (250 trading days, Jan 2 – Dec 30, 2026)
